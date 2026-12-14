@@ -8,7 +8,7 @@ export const SITE_CONFIG = {
   showPrices: false, // SHOW_PRICES flag (default false) -> shows "Price on request"
 
   contact: {
-    email: "zahir.ahmed@bangladeshhandicrafts.shop",
+    email: "imran.ahmed@bangladeshhandicrafts.shop",
     phone: "+880 1713-001747",
     whatsapp: "+880 1713-001747",
     whatsappClean: "8801713001747",

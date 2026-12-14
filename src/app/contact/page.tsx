@@ -45,7 +45,7 @@ export default function ContactPage() {
     const payload = {
       ...formData,
       to_email: SITE_CONFIG.contact.email,
-      recipient: "zahir.ahmed@bangladeshhandicrafts.shop",
+      recipient: SITE_CONFIG.contact.email,
       subject: `Export Inquiry from ${formData.company || formData.name} (${formData.country})`,
       access_key: web3formsKey || "",
     };
