@@ -90,7 +90,7 @@ export function Header() {
                 title="Chat on WhatsApp"
               >
                 <span className="w-2 h-2 rounded-full bg-emerald-600 inline-block animate-pulse" />
-                <span className="font-mono text-[11px] font-medium">+880 1713-001747</span>
+                <span className="font-mono text-[11px] font-medium">{SITE_CONFIG.contact.phone}</span>
               </a>
 
               {/* Export & Retail indicator */}

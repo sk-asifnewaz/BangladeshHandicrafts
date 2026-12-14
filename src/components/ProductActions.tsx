@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import { Plus, Check, ArrowRight, ShieldCheck, Truck } from "lucide-react";
 import { Product } from "@/lib/types";
 import { useEnquiry } from "@/context/EnquiryContext";
+import { SITE_CONFIG } from "@/data/site";
 
 interface ProductActionsProps {
   product: Product;
@@ -83,7 +84,7 @@ export function ProductActions({ product }: ProductActionsProps) {
 
       {/* Direct WhatsApp Quick Chat */}
       <a
-        href={`https://wa.me/8801713001747?text=${encodeURIComponent(
+        href={`https://wa.me/${SITE_CONFIG.contact.whatsappClean}?text=${encodeURIComponent(
           `Hello, I would like to inquire about "${product.name}" (${product.material}) from Bangladesh Handicrafts.`
         )}`}
         target="_blank"
@@ -91,7 +92,7 @@ export function ProductActions({ product }: ProductActionsProps) {
         className="w-full py-3 px-4 border border-[#CCCCCC] hover:border-black text-[#111111] text-xs uppercase tracking-[0.12em] font-medium flex items-center justify-center space-x-2 transition-colors"
       >
         <span className="w-2 h-2 rounded-full bg-emerald-600 inline-block" />
-        <span>Direct WhatsApp Inquiry (+880 1713-001747)</span>
+        <span>Direct WhatsApp Inquiry ({SITE_CONFIG.contact.phone})</span>
       </a>
 
       {/* Trust reassurance */}

@@ -9,9 +9,9 @@ export const SITE_CONFIG = {
 
   contact: {
     email: "imran.ahmed@bangladeshhandicrafts.shop",
-    phone: "+880 1713-001747",
-    whatsapp: "+880 1713-001747",
-    whatsappClean: "8801713001747",
+    phone: "+880 1973-001747",
+    whatsapp: "+880 1973-001747",
+    whatsappClean: "8801973001747",
     address: "[REPLACE: Export Display Suite & Head Office, Gulshan-2, Dhaka 1212, Bangladesh]",
     portOfLoading: "Chittagong Port (Sea Freight) / Hazrat Shahjalal International Airport, Dhaka (Air Cargo)",
     workingHours: "Sunday – Thursday: 09:00 – 18:00 (GMT+6)",
@@ -20,7 +20,7 @@ export const SITE_CONFIG = {
   socials: {
     linkedin: "https://linkedin.com/company/[REPLACE: bangladesh-handicrafts]",
     instagram: "https://instagram.com/[REPLACE: bangladeshhandicrafts]",
-    whatsapp: "https://wa.me/8801713001747",
+    whatsapp: "https://wa.me/8801973001747",
   },
 
   // Centralized strings for future i18n localization (English, German, French)
